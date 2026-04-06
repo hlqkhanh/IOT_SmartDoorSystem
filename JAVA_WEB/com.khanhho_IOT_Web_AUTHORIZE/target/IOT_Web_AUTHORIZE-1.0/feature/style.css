@@ -1,0 +1,194 @@
+body {
+    background: linear-gradient(to bottom right, #f5f5f5, #e0e7e9); /* Cream to light gray gradient */
+    color: #2d3436; /* Dark gray for text */
+    font-family: 'Merriweather', 'Georgia', serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+html, body {
+    height: 100%;
+}
+
+.container {
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    border-radius: 20px !important;
+    background-color: #ffffff; /* White card background */
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    color: #2d3436;
+    border: 2px solid #3498db; /* Soft blue border */
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #3498db; /* Soft blue on hover */
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover i {
+    color: #ffffff;
+}
+
+.card i {
+    font-size: 40px;
+    color: #3498db; /* Soft blue for icons */
+    margin-bottom: 12px;
+}
+
+.card h5 {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.notification {
+    background-color: #ffffff; /* White background */
+    border: 2px solid #3498db; /* Soft blue border */
+    color: #2d3436;
+    padding: 16px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-top: 30px;
+    display: none;
+    text-align: center;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.col-md-3 {
+    flex: 0 0 calc(25% - 20px);
+    max-width: calc(25% - 20px);
+}
+
+#cameraScreen img {
+    border: 5px solid #3498db; /* Soft blue border */
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+    width: 800px;
+}
+
+.shake {
+    animation: shake 0.5s;
+}
+
+.card.active {
+    background-color: #3498db; /* Soft blue for active state */
+    color: #ffffff;
+    transition: all 0.3s ease;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
+}
+
+.card.active i {
+    color: #ffffff;
+}
+
+@keyframes shake {
+    0% {
+        transform: translate(1px, 1px) rotate(0deg);
+    }
+    20% {
+        transform: translate(-2px, -1px) rotate(-1deg);
+    }
+    40% {
+        transform: translate(-1px, 2px) rotate(1deg);
+    }
+    60% {
+        transform: translate(2px, 1px) rotate(0deg);
+    }
+    80% {
+        transform: translate(1px, -1px) rotate(1deg);
+    }
+    100% {
+        transform: translate(1px, 1px) rotate(-1deg);
+    }
+}
+
+.active-micro {
+    background-color: #3498db !important; /* Soft blue for active micro */
+    color: #ffffff !important;
+}
+
+@media (max-width: 1000px){
+
+
+    .container {
+        max-width: 100% !important;
+        height: 100% !important;
+        padding: 20px 10px;
+        margin:  0px !important;
+        margin-top: 20px !important;
+        padding-left: 30px !important;
+        padding-right: 30px !important;
+    }
+
+    
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    .row {
+        gap: 12px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .col-md-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .card {
+        padding: 20px 10px;
+        width: 90%;
+    }
+
+    .card i {
+        font-size: 36px;
+        margin-bottom: 8px;
+    }
+
+    .card h5 {
+        font-size: 1rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 10px 18px;
+        width: 100%;
+    }
+
+    .notification {
+        font-size: 0.9rem;
+        padding: 10px 16px;
+        margin-top: 20px;
+    }
+
+    #cameraScreen img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    #cameraScreen h4 {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+}

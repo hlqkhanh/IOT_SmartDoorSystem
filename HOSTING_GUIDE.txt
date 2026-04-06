@@ -1,0 +1,19 @@
+Connect ESP, Laptop cùng Wifi
+
+Run file flask_server_AUTHORIZE2.py
+Update FLASK_IP trong ESP Code: ESP_Project4.ino
+Nạp lại code cho ESP sau đó lấy ra địa chỉ IP của ESP
+
+Update ESP_ID trong entity.IPAddress.java
+Update esp addr trong ngrok.yml
+Update ESP_ID trong flask_server_AUTHORIZE2.py
+
+Run ngrok start --all trong Terminal
+Update link ngrok trong entity.IPAddress.java
+	80: ESP_ID
+	8080: TOMCAT_SERVER
+	5000: FLASK_SERVER
+
+Run project java_web IOT_Web_AUTHORIZE
+Mở link [tomcat_ngrok]/IOT201_AUTHORIZE
+
